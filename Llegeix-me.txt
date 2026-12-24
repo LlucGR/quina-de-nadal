@@ -1,10 +1,11 @@
 QUINA DE NADAL · RGL STUDIO · VERSIÓ DE PUBLICACIÓ
 ================================
 1. Descomprimeix TOT el ZIP i obre index.html en un navegador.
-2. El joc inclou els 192 clips de veu dins de joc.html. No cal instal·lar res ni accedir a ElevenLabs per jugar.
-3. Per publicar: allotja el contingut de la carpeta, amb index.html a l'arrel. Primer completa les pàgines legals (responsable real, domicili quan calgui, contacte, proveïdor, base jurídica, retenció, destinataris i transferències, si escau) i revisa la configuració de l'allotjament.
+2. El joc normal inclou els 192 clips de veu dins de joc.html. La quina reduïda utilitza els clips dels números 1–45 i les locucions generals dins de joc-reduit.html. No cal instal·lar res ni accedir a ElevenLabs per jugar.
+3. Per actualitzar GitHub Pages: puja els fitxers i mantén les carpetes assets i cartrons. A la branca main, index.html ha de quedar a l’arrel.
 4. Si les veus es van generar amb un pla gratuït d'ElevenLabs, només es poden compartir de manera no comercial i amb atribució al títol. Aquesta versió incorpora el crèdit. La veu s’ha generat amb el pla gratuït; no hi afegeixis anuncis ni explotació comercial amb aquests àudios sense els drets necessaris.
 5. Sense publicitat ni analítica. Desament local desactivat per defecte. El botó de la pàgina de cookies permet esborrar-lo.
 6. 600 cartrons numerats (001-600), 15 números, 3 files de 5 números, 9 columnes, 3 cartrons per A4. 10 lots de 60. El PDF familiar i el complet són subconjunts o la totalitat de la mateixa sèrie; no els barregis amb els lots. Les antigues versions del PDF no formen part d'aquesta sèrie.
-7. Si organitzes una quina amb venda de cartrons o premis de valor, comprova la normativa de l'activitat i els permisos aplicables.
-8. Validació: simulació de 90 extraccions úniques, correspondència de 192 clips, desament i supressió, enllaços locals, 600 cartrons i 1.800 files úniques. Prova manual en dispositius reals pendent.
+7. Modalitat reduïda: 60 cartrons R001–R060 (1–45), 15 números, tres files i tres cartrons per A4. La selecció familiar R001–R015 forma part de la mateixa sèrie; no la barregis amb el PDF de 60.
+8. Si organitzes una quina amb venda de cartrons o premis de valor, comprova la normativa de l'activitat i els permisos aplicables.
+9. Validació: simulacions completes de 90 i 45 extraccions úniques, correspondència dels àudios originals, desament independent i supressió, enllaços locals, 600 cartrons normals i 60 cartrons reduïts. Prova manual en dispositius reals pendent.
